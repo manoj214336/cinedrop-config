@@ -8,6 +8,52 @@
     "stream_resolver": "https://cinedrop-backend.vercel.app",
     "health_check": "https://cinedrop-stream-resolver.cinedrop-api.workers.dev"
   },
+  "plugin_repositories": {
+    "movies_and_series": [
+      {
+        "id": "cloudstream_official",
+        "name": "CloudStream Official Extensions",
+        "description": "Official community maintained scrapers for global movies & TV series",
+        "url": "https://raw.githubusercontent.com/recloudstream/extensions/master/repo.json",
+        "type": "cloudstream",
+        "format": "cs3"
+      },
+      {
+        "id": "phisher_extensions",
+        "name": "Phisher CloudStream Extensions",
+        "description": "High-speed Bollywood, Hindi Dubbed, and Hollywood dual audio scrapers",
+        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+        "type": "cloudstream",
+        "format": "cs3"
+      },
+      {
+        "id": "redowan_extensions",
+        "name": "Redowan CloudStream Repository",
+        "description": "Curated Indian and international streaming extensions",
+        "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/master/repo.json",
+        "type": "cloudstream",
+        "format": "cs3"
+      }
+    ],
+    "anime": [
+      {
+        "id": "yuzono_anime",
+        "name": "Yuzono Anime Repo (270+ Sources)",
+        "description": "Comprehensive anime repository with 270+ multilingual scrapers",
+        "url": "https://raw.githubusercontent.com/yuzono/anime-repo/repo/index.min.json",
+        "type": "aniyomi",
+        "format": "aniyomi_apk"
+      },
+      {
+        "id": "secozzi_anime",
+        "name": "Secozzi Aniyomi Extensions",
+        "description": "Fast anime & Asian drama extensions with clean sub/dub streams",
+        "url": "https://raw.githubusercontent.com/Secozzi/aniyomi-extensions/repo/index.min.json",
+        "type": "aniyomi",
+        "format": "aniyomi_apk"
+      }
+    ]
+  },
   "curated_plugins": [
     {
       "id": "MultiMoviesProvider",
@@ -15,7 +61,8 @@
       "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MultiMoviesProvider.cs3",
       "sha256": "sha256-3a7d8fddcd4b1fd8713e6f731218a216a81b50b291c9451369b483c010aa6161",
       "version": 54,
-      "category": "movies",
+      "category": "movies_and_series",
+      "format": "cs3",
       "language": "hi",
       "enabled_by_default": true,
       "file_size_kb": 141
@@ -27,6 +74,7 @@
       "sha256": "sha256-1609c760b708dc134a4af28731061986d718c12e0e52bf563b112e9a728cfa38",
       "version": 1,
       "category": "anime",
+      "format": "cs3",
       "language": "en",
       "enabled_by_default": true,
       "file_size_kb": 91
@@ -38,6 +86,7 @@
       "sha256": "sha256-f39e2fc245042e933ec91da01e74b8f105e7ba80e6e4b6706c8f6aaaa754f592",
       "version": 39,
       "category": "anime",
+      "format": "cs3",
       "language": "en",
       "enabled_by_default": true,
       "file_size_kb": 117
@@ -48,7 +97,8 @@
       "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/HDhub4u.cs3",
       "sha256": "sha256-a8e13d203258cef18070700428dbf43058392b6be1c5de477ac2031d71c4256e",
       "version": 55,
-      "category": "movies",
+      "category": "movies_and_series",
+      "format": "cs3",
       "language": "hi",
       "enabled_by_default": false,
       "file_size_kb": 119
@@ -59,10 +109,23 @@
       "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeDekhoProvider.cs3",
       "sha256": "sha256-75f365b027ea358a04683fa4d7b0588a21b118cb80424f404ce3be0597d29e24",
       "version": 70,
-      "category": "anime",
+      "category": "anime_hindi",
+      "format": "cs3",
       "language": "hi",
       "enabled_by_default": false,
       "file_size_kb": 110
+    },
+    {
+      "id": "FourKHDHub",
+      "name": "4KHDHub",
+      "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
+      "sha256": "sha256-9d324be9e4b77f804fc903cfeb07eb4431835928d3632abdbf6a4e320d3f82cb",
+      "version": 12,
+      "category": "movies",
+      "format": "cs3",
+      "language": "en",
+      "enabled_by_default": false,
+      "file_size_kb": 106
     }
   ],
   "fcm_topics": {
