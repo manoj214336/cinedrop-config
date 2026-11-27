@@ -5,8 +5,8 @@
   "anilist_enabled": true,
   "plugin_repo": "https://raw.githubusercontent.com/manoj214336/cinedrop-plugins/main/verified/plugins.json",
   "workers": {
-    "stream_resolver": "https://stream.cinedrop.workers.dev",
-    "health_check": "https://health.cinedrop.workers.dev"
+    "stream_resolver": "https://cinedrop-backend.vercel.app",
+    "health_check": "https://cinedrop-stream-resolver.cinedrop-api.workers.dev"
   },
   "curated_plugins": [
     {
