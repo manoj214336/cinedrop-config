@@ -1,7 +1,7 @@
 {
   "version": 5,
   "app_min_version": "1.0.0",
-  "tmdb_key": "your_throwaway_tmdb_key",
+  "tmdb_key": "",
   "anilist_enabled": true,
   "plugin_repo": "https://raw.githubusercontent.com/manoj214336/cinedrop-plugins/main/verified/plugins.json",
   "workers": {
