@@ -35,5 +35,39 @@
     "plugin_timeout_ms": 6000,
     "max_concurrent_plugins": 1,
     "default_quality": "720p"
-  }
+  },
+  "curated_plugins": [
+    {
+      "id": "vidlink",
+      "name": "VidLink Pro",
+      "source_url": "https://raw.githubusercontent.com/manoj214336/cinedrop-plugins/main/extensions/vidlink.js",
+      "sha256": "sha256-033bffc7ba1c41cd1c92e7de356deac7307df6241d8c48414e8d9bcd64998d73",
+      "format": "js",
+      "category": "movies_and_series"
+    },
+    {
+      "id": "twoembed",
+      "name": "2Embed",
+      "source_url": "https://raw.githubusercontent.com/manoj214336/cinedrop-plugins/main/extensions/twoembed.js",
+      "sha256": "sha256-0007757baaff411a11062aff16ac160621f16856338080be9799e7ff72606f62",
+      "format": "js",
+      "category": "movies_and_series"
+    },
+    {
+      "id": "vidprime",
+      "name": "VidPrime",
+      "source_url": "https://raw.githubusercontent.com/manoj214336/cinedrop-plugins/main/extensions/vidprime.js",
+      "sha256": "sha256-d56ef68622d92baec2def1a473676f17e3d0b40868a07a9ac55916fdbaa1c7cf",
+      "format": "js",
+      "category": "movies_and_series"
+    },
+    {
+      "id": "vidsrc",
+      "name": "VidSrc",
+      "source_url": "https://raw.githubusercontent.com/manoj214336/cinedrop-plugins/main/extensions/vidsrc.js",
+      "sha256": "sha256-422df08ffced8bc136c67d05b13d65c20eb46df55fcba3f69a852d139c941fc7",
+      "format": "js",
+      "category": "movies_and_series"
+    }
+  ]
 }
