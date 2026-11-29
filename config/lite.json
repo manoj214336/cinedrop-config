@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "app_min_version": "1.0.0",
   "tmdb_key": "",
   "anilist_enabled": true,
@@ -8,44 +8,32 @@
     "stream_resolver": "https://cinedrop-backend.vercel.app",
     "health_check": "https://cinedrop-stream-resolver.cinedrop-api.workers.dev"
   },
-  "curated_plugins": [
-    {
-      "id": "MultiMoviesProvider",
-      "name": "MultiMovies Lite",
-      "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MultiMoviesProvider.cs3",
-      "sha256": "sha256-3a7d8fddcd4b1fd8713e6f731218a216a81b50b291c9451369b483c010aa6161",
-      "version": 54,
-      "category": "movies",
-      "language": "hi",
-      "enabled_by_default": true,
-      "file_size_kb": 141
-    },
-    {
-      "id": "HiAnime",
-      "name": "HiAnime Lite",
-      "source_url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/HiAnime.cs3",
-      "sha256": "sha256-1609c760b708dc134a4af28731061986d718c12e0e52bf563b112e9a728cfa38",
-      "version": 1,
-      "category": "anime",
-      "language": "en",
-      "enabled_by_default": true,
-      "file_size_kb": 91
-    }
-  ],
-  "fcm_topics": {
-    "updates": "app_updates",
-    "plugin_alerts": "plugin_alerts"
-  },
-  "feature_flags": {
-    "torrent_enabled": false,
-    "debrid_enabled": false,
-    "4k_upscale_enabled": false
+  "plugin_repositories": {
+    "movies_and_series": [
+      {
+        "id": "cinedrop_js",
+        "name": "CineDrop Official JS Extensions",
+        "description": "Verified QuickJS-NG streaming extensions for global movies & TV series",
+        "url": "https://raw.githubusercontent.com/manoj214336/cinedrop-plugins/main/verified/plugins.json",
+        "type": "cinedrop_js",
+        "format": "js"
+      }
+    ],
+    "anime": [
+      {
+        "id": "cinedrop_js_anime",
+        "name": "CineDrop Official Anime JS Extensions",
+        "description": "Verified QuickJS-NG anime extensions with sub/dub streams",
+        "url": "https://raw.githubusercontent.com/manoj214336/cinedrop-plugins/main/verified/plugins.json",
+        "type": "cinedrop_js",
+        "format": "js"
+      }
+    ]
   },
   "settings": {
-    "cache_hours": 48,
+    "cache_hours": 24,
     "plugin_timeout_ms": 6000,
     "max_concurrent_plugins": 1,
-    "default_quality": "720p",
-    "hardware_decoder": true
+    "default_quality": "720p"
   }
 }
